@@ -1,4 +1,4 @@
 # Util
 ---
 # Containers
-### [SortedPriorityQueue](sortedpriorityqueue)
+### [OrderedPriorityQueue](orderedpriorityqueue)
