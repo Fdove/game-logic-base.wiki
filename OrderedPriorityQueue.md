@@ -13,5 +13,6 @@ classDiagram
 		+Peek()
 		+TryDequeue(element : TElement, priority : TPriority)
 		+TryPeek(element : TElement, priority : TPriority)
+		+GetEnumerator() : IEnumerator<#40;TElement,TPriority#41;>
 	}
 ```
