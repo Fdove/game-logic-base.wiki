@@ -1,0 +1,1 @@
+# [GLB.Collections.Generic](glb.collections.generic)
