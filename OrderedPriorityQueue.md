@@ -1,4 +1,2 @@
-# OrderedPriorityQueue
-
-## Definition
+# Definition
 Namespace: GLB.Collections.Generic
