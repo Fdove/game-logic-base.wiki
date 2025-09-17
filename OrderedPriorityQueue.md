@@ -39,10 +39,10 @@ public TElement Peek();
 ```csharp
 public bool TryDequeue(
 		[MaybeNullWhen(false)] out TElement element,
-		[MaybeNullWhen(false)] out TPriority priority)
+		[MaybeNullWhen(false)] out TPriority priority);
 ```
 ```csharp
 public bool TryPeek(
-            [MaybeNullWhen(false)] out TElement element,
-            [MaybeNullWhen(false)] out TPriority priority)
+		[MaybeNullWhen(false)] out TElement element,
+		[MaybeNullWhen(false)] out TPriority priority);
 ```
