@@ -24,3 +24,25 @@ public IReadOnlyList<(TElement element, TPriority priority)> OrderedItems;
 ```
 
 # Methods
+```csharp
+public void Clear();
+```
+```csharp
+public (TElement element, TPriority priority) Dequeue();
+```
+```csharp
+public void Enqueue(TElement element, TPriority priority);
+```
+```csharp
+public TElement Peek();
+```
+```csharp
+public bool TryDequeue(
+		[MaybeNullWhen(false)] out TElement element,
+		[MaybeNullWhen(false)] out TPriority priority)
+```
+```csharp
+public bool TryPeek(
+            [MaybeNullWhen(false)] out TElement element,
+            [MaybeNullWhen(false)] out TPriority priority)
+```
