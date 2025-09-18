@@ -28,7 +28,7 @@ public IReadOnlyList<(TElement element, TPriority priority)> OrderedItems;
 public void Clear();
 ```
 ```csharp
-public (TElement element, TPriority priority) Dequeue();
+public TElement Dequeue();
 ```
 ```csharp
 public void Enqueue(TElement element, TPriority priority);
