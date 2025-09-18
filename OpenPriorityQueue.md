@@ -31,6 +31,9 @@ public void Clear();
 public TElement Dequeue();
 ```
 ```csharp
+public void RemoveAt(int index)
+```
+```csharp
 public void Enqueue(TElement element, TPriority priority);
 ```
 ```csharp
