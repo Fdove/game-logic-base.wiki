@@ -1,1 +1,1 @@
-# [OrderedPriorityQueue](orderedpriorityqueue)
+# [OpenPriorityQueue](openpriorityqueue)
