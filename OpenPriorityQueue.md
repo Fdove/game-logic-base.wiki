@@ -1,15 +1,15 @@
 # Definition
 Namespace: GLB.Collections.Generic
 ```csharp
-public class OrderedPriorityQueue<TElement, TPriority>
+public class OpenPriorityQueue<TElement, TPriority>
 ```
 
 # Constructors
 ```csharp
-public OrderedPriorityQueue();
+public OpenPriorityQueue();
 ```
 ```csharp
-public OrderedPriorityQueue(IComparer<TPriority>? comparer);
+public OpenPriorityQueue(IComparer<TPriority>? comparer);
 ```
 
 # Properties
