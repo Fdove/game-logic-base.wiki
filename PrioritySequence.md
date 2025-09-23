@@ -20,7 +20,7 @@ public IComparer<TPriority> Comparer;
 public int Count;
 ```
 ```csharp
-public IReadOnlyList<(TElement element, TPriority priority)> OrderedItems;
+public IReadOnlyList<(TElement element, TPriority priority)> OrderedElements;
 ```
 ```csharp
 public TElement this[int index];
