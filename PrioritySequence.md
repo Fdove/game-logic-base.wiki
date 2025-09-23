@@ -22,6 +22,9 @@ public int Count;
 ```csharp
 public IReadOnlyList<(TElement element, TPriority priority)> OrderedItems;
 ```
+```csharp
+public TElement this[int index];
+```
 
 # Methods
 ```csharp
